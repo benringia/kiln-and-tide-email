@@ -3,10 +3,11 @@
 A promotional email for Kiln & Tide, a fictional ceramics studio, built as a sample. The brand, products, prices and the
 review are made up.
 
-- [Preview in the browser](https://benringia.github.io/projects/emails/kiln-and-tide/) (sample name and links filled in)
+- [Preview in the browser](https://benringia.github.io/kiln-and-tide-email/) (sample name and links filled in)
 - [`template.html`](template.html): the Klaviyo-ready template, with full image URLs and template tags
 - [`template-mailchimp.html`](template-mailchimp.html): the same email for Mailchimp, its tags translated to merge
   tags (first name with a fallback, view in browser, update profile, unsubscribe, company and address)
+- More of my work: https://benringia.github.io/projects/
 
 ## How it's built
 
@@ -23,9 +24,9 @@ review are made up.
 - UTM parameters on every link. The shop links point at example.com, since the brand isn't real.
 - The HTML is 29 KB, well under the 102 KB where Gmail clips a message.
 
-The preview and the Mailchimp copy are built from the template by `../build_preview.py`, so the three never drift
-apart, and the accessibility checks (alt text, real text headings, 4.5:1 contrast in both modes) follow the
-[One More Pack email](../one-more-pack/).
+The preview and the Mailchimp copy are built from the template by `build_preview.py` (`python build_preview.py`), so
+the three never drift apart, and the accessibility checks (alt text, real text headings, 4.5:1 contrast in both
+modes) follow the [One More Pack email](https://github.com/benringia/one-more-pack-email).
 
 ## Photos
 
